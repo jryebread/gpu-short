@@ -7,7 +7,7 @@ Everything on screen is drawn in code with three.js inside Remotion, and every s
 ## Watch it and render it
 You need [Node.js](https://nodejs.org) 20 or newer and a computer with a graphics card.
 ```
-git clone -b claude/gpu-short-pzay29 https://github.com/jryebread/gpu-short
+git clone https://github.com/jryebread/gpu-short
 cd gpu-short
 npm install
 npm run studio     # opens the film in your browser so you can scrub through it

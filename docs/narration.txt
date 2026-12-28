@@ -1,0 +1,47 @@
+This is your eye,
+this is one pixel,
+and before its light even reaches you,
+a graphics card has colored another one,
+but how do you build one?
+
+Start with a tiny calculator,
+numbers go in,
+a color comes out,
+that's a core,
+
+but a 4K screen has 8 million pixels,
+and it wants new ones 120 times a second,
+so you crank up the speed,
+but much past 6 gigahertz it cooks itself,
+
+so don't build one genius,
+build 21,000 simple ones,
+that's a GPU,
+
+but 21,000 workers need 21,000 orders,
+so one boss shouts,
+and 32 of them do the same thing at once,
+
+but now they're starving,
+their numbers are stored too far away,
+so you pack memory right around the chip,
+and move almost 2 trillion bytes a second,
+that's VRAM,
+
+but all that math makes heat,
+more per inch than a stove burner,
+so you press on a hollow copper plate,
+with water boiling inside,
+that's the vapor chamber,
+add some fans,
+and that's your graphics card,
+
+but here's the twist,
+the math that colors a pixel
+is the same kind of math that runs AI,
+so now they wire up 100,000 of them
+in a single building,
+
+all that,
+from a machine built to color
+one tiny pixel.

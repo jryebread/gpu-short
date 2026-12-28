@@ -16,7 +16,7 @@ npm run render     # the final video        -> out/gpu-short.mp4
 ```
 The first render downloads its own copy of Chrome. If a render runs out of graphics memory, set `setConcurrency(1)` in `remotion.config.ts`. For a faster final render with less motion blur, lower `quality` in `settings/final.json`.
 
-**Not tested yet:** Remotion Studio and the renderer could not be started on the machine that wrote this, because it couldn't download Chrome. The code type checks and bundles, and frames from every scene were drawn and looked at with a separate WebGL setup. Run `npm run studio` before you plan around it.
+**Not tested yet:** a full render. On the machine that wrote this, Remotion Studio starts from a fresh copy of this repo, but there was no Chrome to watch or render the film with. Frames from every scene were drawn and looked at with a separate WebGL setup instead. Scrub through it once in `npm run studio` before you plan around it.
 
 ## Put in your own voice
 The voice in here is a rough computer voice that only holds the timing. The text to read is in `docs/narration.txt`.
